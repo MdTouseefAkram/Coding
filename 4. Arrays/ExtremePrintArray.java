@@ -2,7 +2,7 @@ import java.util.*;
 
 public class ExtremePrintArray {
 
-    static void ExtremePrintArray(int[] arr) {
+    static void extremePrintArray(int[] arr) {
         int left = 0;
         int right = arr.length - 1;
 
